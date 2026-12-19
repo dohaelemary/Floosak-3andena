@@ -449,69 +449,18 @@ def tile(label, value, note):
 
 if page == "home":
 
-    st.markdown(f"""
-    <div class="hero"
-         style="background-image:url(data:image/webp;base64,{image})">
-
-        <div class="hero-copy">
-
-            <span style="letter-spacing:4px;font-size:11px">
-                THE ART OF BANKING INTELLIGENCE
-            </span>
-
-            <h1>
-                Flo<a class="orb"
-                href="?page=studio"
-                target="_self"
-                aria-label="Open Intent Studio">o</a>sak<br>
-                <em>3andena.</em>
-            </h1>
-
-            <p>
-                Every message matters.
-                Understand customer intent and guide requests
-                to the right banking team.
-            </p>
-
-            <a class="cta"
-               href="?page=studio"
-               target="_self">
-                Explore the experience ↗
-            </a>
-
-            <p style="font-size:12px">
-                Tap the glowing O to begin.
-            </p>
-
-        </div>
-    </div>
-    """, unsafe_allow_html=True)
-
-    st.write("")
+    st.markdown(f'''<div class="hero" style="background-image:url(data:image/webp;base64,{image})"><div class="hero-copy"><span style="letter-spacing:4px;font-size:11px">THE ART OF BANKING INTELLIGENCE</span><h1>Flo<a class="orb" href="?page=studio" target="_self" aria-label="Open Intent Studio">o</a>sak<br><em>3andena.</em></h1><p>Every message matters. Understand customer intent and guide requests to the right banking team.</p><a class="cta" href="?page=studio" target="_self">Explore the experience ↗</a><p style="font-size:12px">Tap the glowing O to begin.</p></div></div>''', unsafe_allow_html=True)
 
     a, b, c = st.columns(3)
 
     with a:
-        tile(
-            "01 / UNDERSTAND",
-            "Intent",
-            "Natural language classification"
-        )
+        tile("01 / UNDERSTAND", "Intent", "Natural language classification")
 
     with b:
-        tile(
-            "02 / CONNECT",
-            "Routing",
-            "Department suggestions"
-        )
+        tile("02 / CONNECT", "Routing", "Department suggestions")
 
     with c:
-        tile(
-            "03 / REVIEW",
-            "Insights",
-            "Model evaluation"
-        )
-
+        tile("03 / REVIEW", "Insights", "Model evaluation")
 
 # ================= WORKSPACE =================
 
