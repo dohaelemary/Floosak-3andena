@@ -1,10 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 streamlit
 pandas==2.2.3
 numpy==1.26.4
 scikit-learn==1.5.2
 joblib
 nltk
-torch
+torch==2.6.0+cpu
 sentence-transformers
 Pillow
 matplotlib==3.9.2
